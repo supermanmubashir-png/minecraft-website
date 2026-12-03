@@ -1,10 +1,10 @@
 [gd_scene load_steps=2 format=3]
 
+[sub_resource type="BoxMesh" id="BoxMesh_floor"]
+size = Vector3(12, 0.2, 12)
+
 [node name="CommunityHouse" type="Node3D"]
 
 [node name="Floor" type="MeshInstance3D" parent="."]
 position = Vector3(0, -0.1, 0)
 mesh = SubResource("BoxMesh_floor")
-
-[sub_resource type="BoxMesh" id="BoxMesh_floor"]
-size = Vector3(12, 0.2, 12)

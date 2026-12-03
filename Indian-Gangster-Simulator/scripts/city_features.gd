@@ -26,9 +26,9 @@ func _ready() -> void:
 
 func _process(delta: float) -> void:
 	for car in cars:
-		car.position += car.transform.basis.z * delta * float(car.get_meta("speed"))
-		if abs(car.position.x) > 92 or abs(car.position.z) > 92:
-			car.position = Vector3(-88 if car.position.x > 0 else 88, 0.55, car.position.z)
+		car.position.x += delta * float(car.get_meta("speed"))
+		if car.position.x > 92:
+			car.position.x = -92
 	for npc in walkers:
 		var destination: Vector3 = npc.get_meta("destination")
 		var direction := destination - npc.position
@@ -38,7 +38,7 @@ func _process(delta: float) -> void:
 		else:
 			npc.position += direction.normalized() * delta * 1.15
 			npc.look_at(Vector3(destination.x, npc.position.y, destination.z))
-	if player and not inside and player.global_position.distance_to(target) < 4.0:
+	if chapter < campaign.size() and player and not inside and player.global_position.distance_to(target) < 4.0:
 		_complete_chapter()
 
 func _load_campaign() -> void:
@@ -125,6 +125,7 @@ func _set_chapter() -> void:
 	dialogue_label.text = item.dialogue
 
 func _complete_chapter() -> void:
+	if chapter >= campaign.size(): return
 	var item: Dictionary = campaign[chapter % campaign.size()]
 	GameData.player_cash += int(item.reward)
 	GameData.completed_missions.append(str(item.id))

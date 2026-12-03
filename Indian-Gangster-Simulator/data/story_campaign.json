@@ -1,0 +1,173 @@
+{
+  "title": "Roads of Naya Mumbai",
+  "chapters": [
+    {
+      "id": "ch01",
+      "title": "A New Start",
+      "contact": "Rafiq the Mechanic",
+      "brief": "Meet Rafiq outside the old workshop and learn the city routes.",
+      "objective": "Visit Rafiq's workshop",
+      "target": [
+        12,
+        0,
+        12
+      ],
+      "reward": 300,
+      "dialogue": "Rafiq: Welcome to Naya Mumbai. Keep your word and this city will open up to you."
+    },
+    {
+      "id": "ch02",
+      "title": "The Missing Parcel",
+      "contact": "Meera",
+      "brief": "Find the parcel left near the central market.",
+      "objective": "Find the market parcel",
+      "target": [
+        -26,
+        0,
+        -38
+      ],
+      "reward": 350,
+      "dialogue": "Meera: The market is busy today. Look around the delivery counter."
+    },
+    {
+      "id": "ch03",
+      "title": "A Helpful Ride",
+      "contact": "Imran",
+      "brief": "Give Imran a lift to the bus depot.",
+      "objective": "Reach the bus depot",
+      "target": [
+        36,
+        0,
+        -52
+      ],
+      "reward": 400,
+      "dialogue": "Imran: Thanks for the ride. The depot is just ahead."
+    },
+    {
+      "id": "ch04",
+      "title": "Festival Lights",
+      "contact": "Asha",
+      "brief": "Take festival supplies to the neighbourhood square.",
+      "objective": "Deliver festival supplies",
+      "target": [
+        -45,
+        0,
+        18
+      ],
+      "reward": 450,
+      "dialogue": "Asha: These lights will make the whole street shine."
+    },
+    {
+      "id": "ch05",
+      "title": "Workshop Trouble",
+      "contact": "Rafiq",
+      "brief": "Check on a customer vehicle waiting at the repair yard.",
+      "objective": "Visit the repair yard",
+      "target": [
+        52,
+        0,
+        26
+      ],
+      "reward": 500,
+      "dialogue": "Rafiq: Every good driver knows when to stop and help."
+    },
+    {
+      "id": "ch06",
+      "title": "The Old Library",
+      "contact": "Meera",
+      "brief": "Return a borrowed book to the community library.",
+      "objective": "Visit the community library",
+      "target": [
+        -58,
+        0,
+        -12
+      ],
+      "reward": 500,
+      "dialogue": "Meera: A city is built by people who look after one another."
+    },
+    {
+      "id": "ch07",
+      "title": "Rainy Day Route",
+      "contact": "Imran",
+      "brief": "Reach the covered shelter before the rain gets heavier.",
+      "objective": "Reach the covered shelter",
+      "target": [
+        20,
+        0,
+        58
+      ],
+      "reward": 550,
+      "dialogue": "Imran: That was close. The weather changes quickly here."
+    },
+    {
+      "id": "ch08",
+      "title": "Market Morning",
+      "contact": "Asha",
+      "brief": "Bring fresh produce to the neighbourhood kitchen.",
+      "objective": "Visit the neighbourhood kitchen",
+      "target": [
+        -70,
+        0,
+        48
+      ],
+      "reward": 600,
+      "dialogue": "Asha: The whole block is counting on this delivery."
+    },
+    {
+      "id": "ch09",
+      "title": "A Fair Deal",
+      "contact": "Rafiq",
+      "brief": "Meet Rafiq at the waterfront and discuss a new job.",
+      "objective": "Meet at the waterfront",
+      "target": [
+        68,
+        0,
+        -68
+      ],
+      "reward": 650,
+      "dialogue": "Rafiq: Honest work builds a name that lasts."
+    },
+    {
+      "id": "ch10",
+      "title": "The Long Commute",
+      "contact": "Imran",
+      "brief": "Pick up Imran and reach the railway station.",
+      "objective": "Reach the railway station",
+      "target": [
+        -12,
+        0,
+        72
+      ],
+      "reward": 700,
+      "dialogue": "Imran: You made that journey feel easy."
+    },
+    {
+      "id": "ch11",
+      "title": "Community Day",
+      "contact": "Meera",
+      "brief": "Visit the community centre and help prepare for the event.",
+      "objective": "Reach the community centre",
+      "target": [
+        78,
+        0,
+        12
+      ],
+      "reward": 750,
+      "dialogue": "Meera: Everyone has a part to play today."
+    },
+    {
+      "id": "ch12",
+      "title": "Naya Mumbai",
+      "contact": "The neighbourhood",
+      "brief": "Meet your friends at the city viewpoint and celebrate a fresh beginning.",
+      "objective": "Reach the city viewpoint",
+      "target": [
+        0,
+        0,
+        -78
+      ],
+      "reward": 1200,
+      "dialogue": "Together: This is our city. The next chapter is yours."
+    }
+  ]
+}

@@ -1,36 +1,37 @@
 # Indian Gangster Simulator
 
-A Godot 4 open-world city sandbox prototype set in a fictional Indian-inspired city.
+A Godot 4 Indian-inspired open-city gameplay prototype.
 
-## Open the project
+## Import
 1. Install Godot 4.3 or newer.
-2. Download or clone this repository.
-3. In Godot, choose **Import** and select this folder: `Indian-Gangster-Simulator/project.godot`.
-4. Open the project and press **F6** for the current scene or **F5** to run the game.
+2. Download/clone this repository.
+3. In Godot, select **Import** and choose `Indian-Gangster-Simulator/project.godot`.
+4. Press **F5** to run.
 
-## Current prototype features
+## Playable features
 - Splash screen and main menu.
-- Story Mode and Sandbox Mode entry points.
-- Procedurally generated low-poly city blocks and roads.
-- Third-person character movement, sprinting, jumping and mouse camera.
-- A decorative yellow tuk-tuk in the city.
-- Local save-game scaffold.
-- ENet host/join custom-room prototype on port 8910.
-- 120 mission/story concepts in `data/missions.json`.
+- Story and sandbox entry modes.
+- Procedurally generated low-poly city blocks and road network.
+- Third-person player movement, sprinting, jumping and mouse camera.
+- Enter and drive the yellow tuk-tuk; press E again to exit.
+- Repeatable city delivery/exploration objectives with a world marker.
+- ₹250 reward per completed objective.
+- Save button stores cash and completed objective IDs locally.
+- Basic ENet host/join room connection screen.
 
 ## Controls
-- WASD: move
-- Mouse: look around
-- Shift: sprint
+- WASD: move / drive
+- Mouse: look
+- Shift: sprint on foot
 - Space: jump
-- E: reserved interaction key
+- E: interact / enter or exit tuk-tuk
 - Esc: release mouse
 
-## Important scope note
-This is a playable foundation, not a finished GTA-scale game. The 120 entries are mission concepts, not fully implemented missions. The tuk-tuk is currently a world prop, not a drivable vehicle. Multiplayer is a basic connection scaffold; player synchronization, matchmaking, security, and internet deployment are not implemented. Story progression, NPCs, traffic, audio, polished art, mobile controls, and full vehicle systems remain future work.
+## Current scope
+This is an expanding prototype, not a finished GTA-scale release. The city is procedural and low-poly. Current objectives are repeatable prototype tasks, not 120 authored story missions. The tuk-tuk has simple arcade movement. Multiplayer currently creates a connection only; it does not yet synchronize player movement or game state. NPCs, traffic, voice acting, detailed interiors, full story campaign, touch controls, audio, advanced vehicle physics, and polished assets remain future work.
 
 ## Performance
-The project uses Godot's Compatibility renderer and simple procedural meshes to target older PCs and integrated graphics.
+Uses the Godot Compatibility renderer and simple meshes for older PCs and integrated graphics.
 
 ## Credits
-Game concept and direction: Mubashir, with Noman and Izaan as planning collaborators.
+Game concept and direction: Mubashir. Planning collaborators: Noman and Izaan.

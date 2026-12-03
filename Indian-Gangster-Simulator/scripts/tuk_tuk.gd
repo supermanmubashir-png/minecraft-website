@@ -36,7 +36,7 @@ func enter_vehicle(player: CharacterBody3D) -> void:
 		return
 	driver = player
 	driving = true
-	player.active = false
+	player.set("active", false)
 	player.visible = false
 	player.global_position = global_position
 	camera.current = true
@@ -46,7 +46,7 @@ func _exit_vehicle() -> void:
 	if driver == null:
 		return
 	driving = false
-	driver.active = true
+	driver.set("active", true)
 	driver.visible = true
 	driver.global_position = global_position + global_transform.basis.x * 2.0 + Vector3.UP
 	driver.velocity = Vector3.ZERO

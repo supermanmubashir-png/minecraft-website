@@ -1,0 +1,1086 @@
+{
+  "city": "Naya Mumbai",
+  "note": "Mission concepts only; these are not implemented gameplay missions.",
+  "missions": [
+    {
+      "id": "mission_001",
+      "title": "Market Delivery",
+      "area": "Old City",
+      "type": "delivery",
+      "summary": "Complete a timed delivery and reach the marked destination.",
+      "reward": 100,
+      "status": "concept"
+    },
+    {
+      "id": "mission_002",
+      "title": "Monsoon Supply Run",
+      "area": "Marine Road",
+      "type": "exploration",
+      "summary": "Explore the district, meet local characters and discover a hidden landmark.",
+      "reward": 150,
+      "status": "concept"
+    },
+    {
+      "id": "mission_003",
+      "title": "Old City Photo Tour",
+      "area": "Naya Bazaar",
+      "type": "community",
+      "summary": "Help residents prepare a neighbourhood event and collect the required items.",
+      "reward": 200,
+      "status": "concept"
+    },
+    {
+      "id": "mission_004",
+      "title": "Festival Decoration",
+      "area": "Lake District",
+      "type": "time_trial",
+      "summary": "Navigate the city route before the timer expires.",
+      "reward": 250,
+      "status": "concept"
+    },
+    {
+      "id": "mission_005",
+      "title": "Tea Stall Rescue",
+      "area": "Hill View",
+      "type": "delivery",
+      "summary": "Complete a timed delivery and reach the marked destination.",
+      "reward": 300,
+      "status": "concept"
+    },
+    {
+      "id": "mission_006",
+      "title": "Lost Parcel",
+      "area": "Central Station",
+      "type": "exploration",
+      "summary": "Explore the district, meet local characters and discover a hidden landmark.",
+      "reward": 350,
+      "status": "concept"
+    },
+    {
+      "id": "mission_007",
+      "title": "Harbour Errand",
+      "area": "Harbour Ward",
+      "type": "community",
+      "summary": "Help residents prepare a neighbourhood event and collect the required items.",
+      "reward": 400,
+      "status": "concept"
+    },
+    {
+      "id": "mission_008",
+      "title": "Hill Road Courier",
+      "area": "Market Circle",
+      "type": "time_trial",
+      "summary": "Navigate the city route before the timer expires.",
+      "reward": 450,
+      "status": "concept"
+    },
+    {
+      "id": "mission_009",
+      "title": "School Supplies",
+      "area": "Green Colony",
+      "type": "delivery",
+      "summary": "Complete a timed delivery and reach the marked destination.",
+      "reward": 500,
+      "status": "concept"
+    },
+    {
+      "id": "mission_010",
+      "title": "Street Food Trail",
+      "area": "Festival Grounds",
+      "type": "exploration",
+      "summary": "Explore the district, meet local characters and discover a hidden landmark.",
+      "reward": 100,
+      "status": "concept"
+    },
+    {
+      "id": "mission_011",
+      "title": "Community Match",
+      "area": "University Quarter",
+      "type": "community",
+      "summary": "Help residents prepare a neighbourhood event and collect the required items.",
+      "reward": 150,
+      "status": "concept"
+    },
+    {
+      "id": "mission_012",
+      "title": "Bus Depot Shift",
+      "area": "Riverfront",
+      "type": "time_trial",
+      "summary": "Navigate the city route before the timer expires.",
+      "reward": 200,
+      "status": "concept"
+    },
+    {
+      "id": "mission_013",
+      "title": "Repair Shop Pickup",
+      "area": "Old City",
+      "type": "delivery",
+      "summary": "Complete a timed delivery and reach the marked destination.",
+      "reward": 250,
+      "status": "concept"
+    },
+    {
+      "id": "mission_014",
+      "title": "Wedding Invitation Run",
+      "area": "Marine Road",
+      "type": "exploration",
+      "summary": "Explore the district, meet local characters and discover a hidden landmark.",
+      "reward": 300,
+      "status": "concept"
+    },
+    {
+      "id": "mission_015",
+      "title": "Riverside Cleanup",
+      "area": "Naya Bazaar",
+      "type": "community",
+      "summary": "Help residents prepare a neighbourhood event and collect the required items.",
+      "reward": 350,
+      "status": "concept"
+    },
+    {
+      "id": "mission_016",
+      "title": "Temple Fair Setup",
+      "area": "Lake District",
+      "type": "time_trial",
+      "summary": "Navigate the city route before the timer expires.",
+      "reward": 400,
+      "status": "concept"
+    },
+    {
+      "id": "mission_017",
+      "title": "Library Book Return",
+      "area": "Hill View",
+      "type": "delivery",
+      "summary": "Complete a timed delivery and reach the marked destination.",
+      "reward": 450,
+      "status": "concept"
+    },
+    {
+      "id": "mission_018",
+      "title": "Radio Station Visit",
+      "area": "Central Station",
+      "type": "exploration",
+      "summary": "Explore the district, meet local characters and discover a hidden landmark.",
+      "reward": 500,
+      "status": "concept"
+    },
+    {
+      "id": "mission_019",
+      "title": "Cinema Poster Route",
+      "area": "Harbour Ward",
+      "type": "community",
+      "summary": "Help residents prepare a neighbourhood event and collect the required items.",
+      "reward": 100,
+      "status": "concept"
+    },
+    {
+      "id": "mission_020",
+      "title": "Rainy Day Taxi",
+      "area": "Market Circle",
+      "type": "time_trial",
+      "summary": "Navigate the city route before the timer expires.",
+      "reward": 150,
+      "status": "concept"
+    },
+    {
+      "id": "mission_021",
+      "title": "Neighbourhood Cricket",
+      "area": "Green Colony",
+      "type": "delivery",
+      "summary": "Complete a timed delivery and reach the marked destination.",
+      "reward": 200,
+      "status": "concept"
+    },
+    {
+      "id": "mission_022",
+      "title": "Museum Collection",
+      "area": "Festival Grounds",
+      "type": "exploration",
+      "summary": "Explore the district, meet local characters and discover a hidden landmark.",
+      "reward": 250,
+      "status": "concept"
+    },
+    {
+      "id": "mission_023",
+      "title": "Flower Market Dash",
+      "area": "University Quarter",
+      "type": "community",
+      "summary": "Help residents prepare a neighbourhood event and collect the required items.",
+      "reward": 300,
+      "status": "concept"
+    },
+    {
+      "id": "mission_024",
+      "title": "Power Outage Check",
+      "area": "Riverfront",
+      "type": "time_trial",
+      "summary": "Navigate the city route before the timer expires.",
+      "reward": 350,
+      "status": "concept"
+    },
+    {
+      "id": "mission_025",
+      "title": "Water Tanker Escort",
+      "area": "Old City",
+      "type": "delivery",
+      "summary": "Complete a timed delivery and reach the marked destination.",
+      "reward": 400,
+      "status": "concept"
+    },
+    {
+      "id": "mission_026",
+      "title": "Music Equipment Run",
+      "area": "Marine Road",
+      "type": "exploration",
+      "summary": "Explore the district, meet local characters and discover a hidden landmark.",
+      "reward": 450,
+      "status": "concept"
+    },
+    {
+      "id": "mission_027",
+      "title": "Newspaper Route",
+      "area": "Naya Bazaar",
+      "type": "community",
+      "summary": "Help residents prepare a neighbourhood event and collect the required items.",
+      "reward": 500,
+      "status": "concept"
+    },
+    {
+      "id": "mission_028",
+      "title": "Ferry Terminal Pickup",
+      "area": "Lake District",
+      "type": "time_trial",
+      "summary": "Navigate the city route before the timer expires.",
+      "reward": 100,
+      "status": "concept"
+    },
+    {
+      "id": "mission_029",
+      "title": "Night Market Setup",
+      "area": "Hill View",
+      "type": "delivery",
+      "summary": "Complete a timed delivery and reach the marked destination.",
+      "reward": 150,
+      "status": "concept"
+    },
+    {
+      "id": "mission_030",
+      "title": "Lost Puppy Search",
+      "area": "Central Station",
+      "type": "exploration",
+      "summary": "Explore the district, meet local characters and discover a hidden landmark.",
+      "reward": 200,
+      "status": "concept"
+    },
+    {
+      "id": "mission_031",
+      "title": "Market Delivery 2",
+      "area": "Harbour Ward",
+      "type": "community",
+      "summary": "Help residents prepare a neighbourhood event and collect the required items.",
+      "reward": 250,
+      "status": "concept"
+    },
+    {
+      "id": "mission_032",
+      "title": "Monsoon Supply Run 2",
+      "area": "Market Circle",
+      "type": "time_trial",
+      "summary": "Navigate the city route before the timer expires.",
+      "reward": 300,
+      "status": "concept"
+    },
+    {
+      "id": "mission_033",
+      "title": "Old City Photo Tour 2",
+      "area": "Green Colony",
+      "type": "delivery",
+      "summary": "Complete a timed delivery and reach the marked destination.",
+      "reward": 350,
+      "status": "concept"
+    },
+    {
+      "id": "mission_034",
+      "title": "Festival Decoration 2",
+      "area": "Festival Grounds",
+      "type": "exploration",
+      "summary": "Explore the district, meet local characters and discover a hidden landmark.",
+      "reward": 400,
+      "status": "concept"
+    },
+    {
+      "id": "mission_035",
+      "title": "Tea Stall Rescue 2",
+      "area": "University Quarter",
+      "type": "community",
+      "summary": "Help residents prepare a neighbourhood event and collect the required items.",
+      "reward": 450,
+      "status": "concept"
+    },
+    {
+      "id": "mission_036",
+      "title": "Lost Parcel 2",
+      "area": "Riverfront",
+      "type": "time_trial",
+      "summary": "Navigate the city route before the timer expires.",
+      "reward": 500,
+      "status": "concept"
+    },
+    {
+      "id": "mission_037",
+      "title": "Harbour Errand 2",
+      "area": "Old City",
+      "type": "delivery",
+      "summary": "Complete a timed delivery and reach the marked destination.",
+      "reward": 100,
+      "status": "concept"
+    },
+    {
+      "id": "mission_038",
+      "title": "Hill Road Courier 2",
+      "area": "Marine Road",
+      "type": "exploration",
+      "summary": "Explore the district, meet local characters and discover a hidden landmark.",
+      "reward": 150,
+      "status": "concept"
+    },
+    {
+      "id": "mission_039",
+      "title": "School Supplies 2",
+      "area": "Naya Bazaar",
+      "type": "community",
+      "summary": "Help residents prepare a neighbourhood event and collect the required items.",
+      "reward": 200,
+      "status": "concept"
+    },
+    {
+      "id": "mission_040",
+      "title": "Street Food Trail 2",
+      "area": "Lake District",
+      "type": "time_trial",
+      "summary": "Navigate the city route before the timer expires.",
+      "reward": 250,
+      "status": "concept"
+    },
+    {
+      "id": "mission_041",
+      "title": "Community Match 2",
+      "area": "Hill View",
+      "type": "delivery",
+      "summary": "Complete a timed delivery and reach the marked destination.",
+      "reward": 300,
+      "status": "concept"
+    },
+    {
+      "id": "mission_042",
+      "title": "Bus Depot Shift 2",
+      "area": "Central Station",
+      "type": "exploration",
+      "summary": "Explore the district, meet local characters and discover a hidden landmark.",
+      "reward": 350,
+      "status": "concept"
+    },
+    {
+      "id": "mission_043",
+      "title": "Repair Shop Pickup 2",
+      "area": "Harbour Ward",
+      "type": "community",
+      "summary": "Help residents prepare a neighbourhood event and collect the required items.",
+      "reward": 400,
+      "status": "concept"
+    },
+    {
+      "id": "mission_044",
+      "title": "Wedding Invitation Run 2",
+      "area": "Market Circle",
+      "type": "time_trial",
+      "summary": "Navigate the city route before the timer expires.",
+      "reward": 450,
+      "status": "concept"
+    },
+    {
+      "id": "mission_045",
+      "title": "Riverside Cleanup 2",
+      "area": "Green Colony",
+      "type": "delivery",
+      "summary": "Complete a timed delivery and reach the marked destination.",
+      "reward": 500,
+      "status": "concept"
+    },
+    {
+      "id": "mission_046",
+      "title": "Temple Fair Setup 2",
+      "area": "Festival Grounds",
+      "type": "exploration",
+      "summary": "Explore the district, meet local characters and discover a hidden landmark.",
+      "reward": 100,
+      "status": "concept"
+    },
+    {
+      "id": "mission_047",
+      "title": "Library Book Return 2",
+      "area": "University Quarter",
+      "type": "community",
+      "summary": "Help residents prepare a neighbourhood event and collect the required items.",
+      "reward": 150,
+      "status": "concept"
+    },
+    {
+      "id": "mission_048",
+      "title": "Radio Station Visit 2",
+      "area": "Riverfront",
+      "type": "time_trial",
+      "summary": "Navigate the city route before the timer expires.",
+      "reward": 200,
+      "status": "concept"
+    },
+    {
+      "id": "mission_049",
+      "title": "Cinema Poster Route 2",
+      "area": "Old City",
+      "type": "delivery",
+      "summary": "Complete a timed delivery and reach the marked destination.",
+      "reward": 250,
+      "status": "concept"
+    },
+    {
+      "id": "mission_050",
+      "title": "Rainy Day Taxi 2",
+      "area": "Marine Road",
+      "type": "exploration",
+      "summary": "Explore the district, meet local characters and discover a hidden landmark.",
+      "reward": 300,
+      "status": "concept"
+    },
+    {
+      "id": "mission_051",
+      "title": "Neighbourhood Cricket 2",
+      "area": "Naya Bazaar",
+      "type": "community",
+      "summary": "Help residents prepare a neighbourhood event and collect the required items.",
+      "reward": 350,
+      "status": "concept"
+    },
+    {
+      "id": "mission_052",
+      "title": "Museum Collection 2",
+      "area": "Lake District",
+      "type": "time_trial",
+      "summary": "Navigate the city route before the timer expires.",
+      "reward": 400,
+      "status": "concept"
+    },
+    {
+      "id": "mission_053",
+      "title": "Flower Market Dash 2",
+      "area": "Hill View",
+      "type": "delivery",
+      "summary": "Complete a timed delivery and reach the marked destination.",
+      "reward": 450,
+      "status": "concept"
+    },
+    {
+      "id": "mission_054",
+      "title": "Power Outage Check 2",
+      "area": "Central Station",
+      "type": "exploration",
+      "summary": "Explore the district, meet local characters and discover a hidden landmark.",
+      "reward": 500,
+      "status": "concept"
+    },
+    {
+      "id": "mission_055",
+      "title": "Water Tanker Escort 2",
+      "area": "Harbour Ward",
+      "type": "community",
+      "summary": "Help residents prepare a neighbourhood event and collect the required items.",
+      "reward": 100,
+      "status": "concept"
+    },
+    {
+      "id": "mission_056",
+      "title": "Music Equipment Run 2",
+      "area": "Market Circle",
+      "type": "time_trial",
+      "summary": "Navigate the city route before the timer expires.",
+      "reward": 150,
+      "status": "concept"
+    },
+    {
+      "id": "mission_057",
+      "title": "Newspaper Route 2",
+      "area": "Green Colony",
+      "type": "delivery",
+      "summary": "Complete a timed delivery and reach the marked destination.",
+      "reward": 200,
+      "status": "concept"
+    },
+    {
+      "id": "mission_058",
+      "title": "Ferry Terminal Pickup 2",
+      "area": "Festival Grounds",
+      "type": "exploration",
+      "summary": "Explore the district, meet local characters and discover a hidden landmark.",
+      "reward": 250,
+      "status": "concept"
+    },
+    {
+      "id": "mission_059",
+      "title": "Night Market Setup 2",
+      "area": "University Quarter",
+      "type": "community",
+      "summary": "Help residents prepare a neighbourhood event and collect the required items.",
+      "reward": 300,
+      "status": "concept"
+    },
+    {
+      "id": "mission_060",
+      "title": "Lost Puppy Search 2",
+      "area": "Riverfront",
+      "type": "time_trial",
+      "summary": "Navigate the city route before the timer expires.",
+      "reward": 350,
+      "status": "concept"
+    },
+    {
+      "id": "mission_061",
+      "title": "Market Delivery 3",
+      "area": "Old City",
+      "type": "delivery",
+      "summary": "Complete a timed delivery and reach the marked destination.",
+      "reward": 400,
+      "status": "concept"
+    },
+    {
+      "id": "mission_062",
+      "title": "Monsoon Supply Run 3",
+      "area": "Marine Road",
+      "type": "exploration",
+      "summary": "Explore the district, meet local characters and discover a hidden landmark.",
+      "reward": 450,
+      "status": "concept"
+    },
+    {
+      "id": "mission_063",
+      "title": "Old City Photo Tour 3",
+      "area": "Naya Bazaar",
+      "type": "community",
+      "summary": "Help residents prepare a neighbourhood event and collect the required items.",
+      "reward": 500,
+      "status": "concept"
+    },
+    {
+      "id": "mission_064",
+      "title": "Festival Decoration 3",
+      "area": "Lake District",
+      "type": "time_trial",
+      "summary": "Navigate the city route before the timer expires.",
+      "reward": 100,
+      "status": "concept"
+    },
+    {
+      "id": "mission_065",
+      "title": "Tea Stall Rescue 3",
+      "area": "Hill View",
+      "type": "delivery",
+      "summary": "Complete a timed delivery and reach the marked destination.",
+      "reward": 150,
+      "status": "concept"
+    },
+    {
+      "id": "mission_066",
+      "title": "Lost Parcel 3",
+      "area": "Central Station",
+      "type": "exploration",
+      "summary": "Explore the district, meet local characters and discover a hidden landmark.",
+      "reward": 200,
+      "status": "concept"
+    },
+    {
+      "id": "mission_067",
+      "title": "Harbour Errand 3",
+      "area": "Harbour Ward",
+      "type": "community",
+      "summary": "Help residents prepare a neighbourhood event and collect the required items.",
+      "reward": 250,
+      "status": "concept"
+    },
+    {
+      "id": "mission_068",
+      "title": "Hill Road Courier 3",
+      "area": "Market Circle",
+      "type": "time_trial",
+      "summary": "Navigate the city route before the timer expires.",
+      "reward": 300,
+      "status": "concept"
+    },
+    {
+      "id": "mission_069",
+      "title": "School Supplies 3",
+      "area": "Green Colony",
+      "type": "delivery",
+      "summary": "Complete a timed delivery and reach the marked destination.",
+      "reward": 350,
+      "status": "concept"
+    },
+    {
+      "id": "mission_070",
+      "title": "Street Food Trail 3",
+      "area": "Festival Grounds",
+      "type": "exploration",
+      "summary": "Explore the district, meet local characters and discover a hidden landmark.",
+      "reward": 400,
+      "status": "concept"
+    },
+    {
+      "id": "mission_071",
+      "title": "Community Match 3",
+      "area": "University Quarter",
+      "type": "community",
+      "summary": "Help residents prepare a neighbourhood event and collect the required items.",
+      "reward": 450,
+      "status": "concept"
+    },
+    {
+      "id": "mission_072",
+      "title": "Bus Depot Shift 3",
+      "area": "Riverfront",
+      "type": "time_trial",
+      "summary": "Navigate the city route before the timer expires.",
+      "reward": 500,
+      "status": "concept"
+    },
+    {
+      "id": "mission_073",
+      "title": "Repair Shop Pickup 3",
+      "area": "Old City",
+      "type": "delivery",
+      "summary": "Complete a timed delivery and reach the marked destination.",
+      "reward": 100,
+      "status": "concept"
+    },
+    {
+      "id": "mission_074",
+      "title": "Wedding Invitation Run 3",
+      "area": "Marine Road",
+      "type": "exploration",
+      "summary": "Explore the district, meet local characters and discover a hidden landmark.",
+      "reward": 150,
+      "status": "concept"
+    },
+    {
+      "id": "mission_075",
+      "title": "Riverside Cleanup 3",
+      "area": "Naya Bazaar",
+      "type": "community",
+      "summary": "Help residents prepare a neighbourhood event and collect the required items.",
+      "reward": 200,
+      "status": "concept"
+    },
+    {
+      "id": "mission_076",
+      "title": "Temple Fair Setup 3",
+      "area": "Lake District",
+      "type": "time_trial",
+      "summary": "Navigate the city route before the timer expires.",
+      "reward": 250,
+      "status": "concept"
+    },
+    {
+      "id": "mission_077",
+      "title": "Library Book Return 3",
+      "area": "Hill View",
+      "type": "delivery",
+      "summary": "Complete a timed delivery and reach the marked destination.",
+      "reward": 300,
+      "status": "concept"
+    },
+    {
+      "id": "mission_078",
+      "title": "Radio Station Visit 3",
+      "area": "Central Station",
+      "type": "exploration",
+      "summary": "Explore the district, meet local characters and discover a hidden landmark.",
+      "reward": 350,
+      "status": "concept"
+    },
+    {
+      "id": "mission_079",
+      "title": "Cinema Poster Route 3",
+      "area": "Harbour Ward",
+      "type": "community",
+      "summary": "Help residents prepare a neighbourhood event and collect the required items.",
+      "reward": 400,
+      "status": "concept"
+    },
+    {
+      "id": "mission_080",
+      "title": "Rainy Day Taxi 3",
+      "area": "Market Circle",
+      "type": "time_trial",
+      "summary": "Navigate the city route before the timer expires.",
+      "reward": 450,
+      "status": "concept"
+    },
+    {
+      "id": "mission_081",
+      "title": "Neighbourhood Cricket 3",
+      "area": "Green Colony",
+      "type": "delivery",
+      "summary": "Complete a timed delivery and reach the marked destination.",
+      "reward": 500,
+      "status": "concept"
+    },
+    {
+      "id": "mission_082",
+      "title": "Museum Collection 3",
+      "area": "Festival Grounds",
+      "type": "exploration",
+      "summary": "Explore the district, meet local characters and discover a hidden landmark.",
+      "reward": 100,
+      "status": "concept"
+    },
+    {
+      "id": "mission_083",
+      "title": "Flower Market Dash 3",
+      "area": "University Quarter",
+      "type": "community",
+      "summary": "Help residents prepare a neighbourhood event and collect the required items.",
+      "reward": 150,
+      "status": "concept"
+    },
+    {
+      "id": "mission_084",
+      "title": "Power Outage Check 3",
+      "area": "Riverfront",
+      "type": "time_trial",
+      "summary": "Navigate the city route before the timer expires.",
+      "reward": 200,
+      "status": "concept"
+    },
+    {
+      "id": "mission_085",
+      "title": "Water Tanker Escort 3",
+      "area": "Old City",
+      "type": "delivery",
+      "summary": "Complete a timed delivery and reach the marked destination.",
+      "reward": 250,
+      "status": "concept"
+    },
+    {
+      "id": "mission_086",
+      "title": "Music Equipment Run 3",
+      "area": "Marine Road",
+      "type": "exploration",
+      "summary": "Explore the district, meet local characters and discover a hidden landmark.",
+      "reward": 300,
+      "status": "concept"
+    },
+    {
+      "id": "mission_087",
+      "title": "Newspaper Route 3",
+      "area": "Naya Bazaar",
+      "type": "community",
+      "summary": "Help residents prepare a neighbourhood event and collect the required items.",
+      "reward": 350,
+      "status": "concept"
+    },
+    {
+      "id": "mission_088",
+      "title": "Ferry Terminal Pickup 3",
+      "area": "Lake District",
+      "type": "time_trial",
+      "summary": "Navigate the city route before the timer expires.",
+      "reward": 400,
+      "status": "concept"
+    },
+    {
+      "id": "mission_089",
+      "title": "Night Market Setup 3",
+      "area": "Hill View",
+      "type": "delivery",
+      "summary": "Complete a timed delivery and reach the marked destination.",
+      "reward": 450,
+      "status": "concept"
+    },
+    {
+      "id": "mission_090",
+      "title": "Lost Puppy Search 3",
+      "area": "Central Station",
+      "type": "exploration",
+      "summary": "Explore the district, meet local characters and discover a hidden landmark.",
+      "reward": 500,
+      "status": "concept"
+    },
+    {
+      "id": "mission_091",
+      "title": "Market Delivery 4",
+      "area": "Harbour Ward",
+      "type": "community",
+      "summary": "Help residents prepare a neighbourhood event and collect the required items.",
+      "reward": 100,
+      "status": "concept"
+    },
+    {
+      "id": "mission_092",
+      "title": "Monsoon Supply Run 4",
+      "area": "Market Circle",
+      "type": "time_trial",
+      "summary": "Navigate the city route before the timer expires.",
+      "reward": 150,
+      "status": "concept"
+    },
+    {
+      "id": "mission_093",
+      "title": "Old City Photo Tour 4",
+      "area": "Green Colony",
+      "type": "delivery",
+      "summary": "Complete a timed delivery and reach the marked destination.",
+      "reward": 200,
+      "status": "concept"
+    },
+    {
+      "id": "mission_094",
+      "title": "Festival Decoration 4",
+      "area": "Festival Grounds",
+      "type": "exploration",
+      "summary": "Explore the district, meet local characters and discover a hidden landmark.",
+      "reward": 250,
+      "status": "concept"
+    },
+    {
+      "id": "mission_095",
+      "title": "Tea Stall Rescue 4",
+      "area": "University Quarter",
+      "type": "community",
+      "summary": "Help residents prepare a neighbourhood event and collect the required items.",
+      "reward": 300,
+      "status": "concept"
+    },
+    {
+      "id": "mission_096",
+      "title": "Lost Parcel 4",
+      "area": "Riverfront",
+      "type": "time_trial",
+      "summary": "Navigate the city route before the timer expires.",
+      "reward": 350,
+      "status": "concept"
+    },
+    {
+      "id": "mission_097",
+      "title": "Harbour Errand 4",
+      "area": "Old City",
+      "type": "delivery",
+      "summary": "Complete a timed delivery and reach the marked destination.",
+      "reward": 400,
+      "status": "concept"
+    },
+    {
+      "id": "mission_098",
+      "title": "Hill Road Courier 4",
+      "area": "Marine Road",
+      "type": "exploration",
+      "summary": "Explore the district, meet local characters and discover a hidden landmark.",
+      "reward": 450,
+      "status": "concept"
+    },
+    {
+      "id": "mission_099",
+      "title": "School Supplies 4",
+      "area": "Naya Bazaar",
+      "type": "community",
+      "summary": "Help residents prepare a neighbourhood event and collect the required items.",
+      "reward": 500,
+      "status": "concept"
+    },
+    {
+      "id": "mission_100",
+      "title": "Street Food Trail 4",
+      "area": "Lake District",
+      "type": "time_trial",
+      "summary": "Navigate the city route before the timer expires.",
+      "reward": 100,
+      "status": "concept"
+    },
+    {
+      "id": "mission_101",
+      "title": "Community Match 4",
+      "area": "Hill View",
+      "type": "delivery",
+      "summary": "Complete a timed delivery and reach the marked destination.",
+      "reward": 150,
+      "status": "concept"
+    },
+    {
+      "id": "mission_102",
+      "title": "Bus Depot Shift 4",
+      "area": "Central Station",
+      "type": "exploration",
+      "summary": "Explore the district, meet local characters and discover a hidden landmark.",
+      "reward": 200,
+      "status": "concept"
+    },
+    {
+      "id": "mission_103",
+      "title": "Repair Shop Pickup 4",
+      "area": "Harbour Ward",
+      "type": "community",
+      "summary": "Help residents prepare a neighbourhood event and collect the required items.",
+      "reward": 250,
+      "status": "concept"
+    },
+    {
+      "id": "mission_104",
+      "title": "Wedding Invitation Run 4",
+      "area": "Market Circle",
+      "type": "time_trial",
+      "summary": "Navigate the city route before the timer expires.",
+      "reward": 300,
+      "status": "concept"
+    },
+    {
+      "id": "mission_105",
+      "title": "Riverside Cleanup 4",
+      "area": "Green Colony",
+      "type": "delivery",
+      "summary": "Complete a timed delivery and reach the marked destination.",
+      "reward": 350,
+      "status": "concept"
+    },
+    {
+      "id": "mission_106",
+      "title": "Temple Fair Setup 4",
+      "area": "Festival Grounds",
+      "type": "exploration",
+      "summary": "Explore the district, meet local characters and discover a hidden landmark.",
+      "reward": 400,
+      "status": "concept"
+    },
+    {
+      "id": "mission_107",
+      "title": "Library Book Return 4",
+      "area": "University Quarter",
+      "type": "community",
+      "summary": "Help residents prepare a neighbourhood event and collect the required items.",
+      "reward": 450,
+      "status": "concept"
+    },
+    {
+      "id": "mission_108",
+      "title": "Radio Station Visit 4",
+      "area": "Riverfront",
+      "type": "time_trial",
+      "summary": "Navigate the city route before the timer expires.",
+      "reward": 500,
+      "status": "concept"
+    },
+    {
+      "id": "mission_109",
+      "title": "Cinema Poster Route 4",
+      "area": "Old City",
+      "type": "delivery",
+      "summary": "Complete a timed delivery and reach the marked destination.",
+      "reward": 100,
+      "status": "concept"
+    },
+    {
+      "id": "mission_110",
+      "title": "Rainy Day Taxi 4",
+      "area": "Marine Road",
+      "type": "exploration",
+      "summary": "Explore the district, meet local characters and discover a hidden landmark.",
+      "reward": 150,
+      "status": "concept"
+    },
+    {
+      "id": "mission_111",
+      "title": "Neighbourhood Cricket 4",
+      "area": "Naya Bazaar",
+      "type": "community",
+      "summary": "Help residents prepare a neighbourhood event and collect the required items.",
+      "reward": 200,
+      "status": "concept"
+    },
+    {
+      "id": "mission_112",
+      "title": "Museum Collection 4",
+      "area": "Lake District",
+      "type": "time_trial",
+      "summary": "Navigate the city route before the timer expires.",
+      "reward": 250,
+      "status": "concept"
+    },
+    {
+      "id": "mission_113",
+      "title": "Flower Market Dash 4",
+      "area": "Hill View",
+      "type": "delivery",
+      "summary": "Complete a timed delivery and reach the marked destination.",
+      "reward": 300,
+      "status": "concept"
+    },
+    {
+      "id": "mission_114",
+      "title": "Power Outage Check 4",
+      "area": "Central Station",
+      "type": "exploration",
+      "summary": "Explore the district, meet local characters and discover a hidden landmark.",
+      "reward": 350,
+      "status": "concept"
+    },
+    {
+      "id": "mission_115",
+      "title": "Water Tanker Escort 4",
+      "area": "Harbour Ward",
+      "type": "community",
+      "summary": "Help residents prepare a neighbourhood event and collect the required items.",
+      "reward": 400,
+      "status": "concept"
+    },
+    {
+      "id": "mission_116",
+      "title": "Music Equipment Run 4",
+      "area": "Market Circle",
+      "type": "time_trial",
+      "summary": "Navigate the city route before the timer expires.",
+      "reward": 450,
+      "status": "concept"
+    },
+    {
+      "id": "mission_117",
+      "title": "Newspaper Route 4",
+      "area": "Green Colony",
+      "type": "delivery",
+      "summary": "Complete a timed delivery and reach the marked destination.",
+      "reward": 500,
+      "status": "concept"
+    },
+    {
+      "id": "mission_118",
+      "title": "Ferry Terminal Pickup 4",
+      "area": "Festival Grounds",
+      "type": "exploration",
+      "summary": "Explore the district, meet local characters and discover a hidden landmark.",
+      "reward": 100,
+      "status": "concept"
+    },
+    {
+      "id": "mission_119",
+      "title": "Night Market Setup 4",
+      "area": "University Quarter",
+      "type": "community",
+      "summary": "Help residents prepare a neighbourhood event and collect the required items.",
+      "reward": 150,
+      "status": "concept"
+    },
+    {
+      "id": "mission_120",
+      "title": "Lost Puppy Search 4",
+      "area": "Riverfront",
+      "type": "time_trial",
+      "summary": "Navigate the city route before the timer expires.",
+      "reward": 200,
+      "status": "concept"
+    }
+  ]
+}

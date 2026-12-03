@@ -2,7 +2,7 @@ extends Node3D
 
 const TUK_TUK_SCENE := preload("res://scenes/tuk_tuk.tscn")
 var player: CharacterBody3D
-var tuk_tuk: CharacterBody3D
+var tuk_tuk: Node3D
 var mission_index := 0
 var mission_target := Vector3(0, 0, -38)
 var mission_marker: MeshInstance3D
@@ -32,7 +32,7 @@ func _ready() -> void:
 func _process(_delta: float) -> void:
 	if player == null or tuk_tuk == null:
 		return
-	var actor_position: Vector3 = tuk_tuk.global_position if tuk_tuk.driving else player.global_position
+	var actor_position: Vector3 = tuk_tuk.global_position if bool(tuk_tuk.get("driving")) else player.global_position
 	if not tuk_tuk.driving and player.global_position.distance_to(tuk_tuk.global_position) < 3.2:
 		prompt_label.text = "Press E to drive the tuk-tuk"
 	elif tuk_tuk.driving:
@@ -45,7 +45,7 @@ func _process(_delta: float) -> void:
 func _unhandled_input(event: InputEvent) -> void:
 	if event.is_action_pressed("interact") and not tuk_tuk.driving:
 		if player.global_position.distance_to(tuk_tuk.global_position) < 3.2:
-			tuk_tuk.enter_vehicle(player)
+			tuk_tuk.call("enter_vehicle", player)
 
 func _create_city() -> void:
 	var ground := MeshInstance3D.new()

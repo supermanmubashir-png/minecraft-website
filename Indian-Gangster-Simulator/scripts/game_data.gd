@@ -85,7 +85,7 @@ func _event_from_data(data: Dictionary) -> InputEvent:
 	var code := int(data.get("code", 0))
 	if str(data.get("type", "key")) == "mouse":
 		var mouse_event := InputEventMouseButton.new()
-		mouse_event.button_index = code as MouseButton
+		mouse_event.set("button_index", code)
 		return mouse_event
 	var key_event := InputEventKey.new()
 	key_event.physical_keycode = code

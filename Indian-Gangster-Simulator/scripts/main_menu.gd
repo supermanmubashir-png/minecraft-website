@@ -172,11 +172,11 @@ func _add_button(parent: VBoxContainer, caption: String, action: Callable, featu
 		normal.bg_color = Color(0.48, 0.32, 0.12, 0.96)
 		normal.border_color = GOLD
 
-	var hover := normal.duplicate()
+	var hover: StyleBoxFlat = normal.duplicate() as StyleBoxFlat
 	hover.bg_color = Color("#d5ad63") if featured else Color("#c6a05b")
 	hover.border_color = Color("#f7dfab")
 
-	var pressed := normal.duplicate()
+	var pressed: StyleBoxFlat = normal.duplicate() as StyleBoxFlat
 	pressed.bg_color = Color("#755329")
 
 	button.add_theme_stylebox_override("normal", normal)

@@ -74,11 +74,20 @@ func _add_button(parent: VBoxContainer, caption: String, action: Callable) -> vo
 
 func _start_story() -> void:
 	GameData.game_mode = "story"
-	get_tree().change_scene_to_file("res://scenes/world.tscn")
+	_launch_world()
 
 func _start_sandbox() -> void:
 	GameData.game_mode = "sandbox"
-	get_tree().change_scene_to_file("res://scenes/world.tscn")
+	_launch_world()
+
+func _launch_world() -> void:
+	var error := get_tree().change_scene_to_file("res://scenes/world.tscn")
+	if error != OK:
+		var dialog := AcceptDialog.new()
+		dialog.title = "Unable to start game"
+		dialog.dialog_text = "Godot could not load the open world. Error code: " + str(error) + "\nCheck the Output and Debugger panels for the original error."
+		add_child(dialog)
+		dialog.popup_centered()
 
 func _open_multiplayer() -> void:
 	get_tree().change_scene_to_file("res://scenes/multiplayer.tscn")

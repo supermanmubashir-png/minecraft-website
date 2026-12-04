@@ -33,10 +33,11 @@ func _ready() -> void:
 func _process(_delta: float) -> void:
 	if player == null or tuk_tuk == null:
 		return
-	var actor_position: Vector3 = tuk_tuk.global_position if bool(tuk_tuk.get("driving")) else player.global_position
-	if not tuk_tuk.driving and player.global_position.distance_to(tuk_tuk.global_position) < 3.2:
+	var vehicle_is_driven := bool(tuk_tuk.get("driving"))
+	var actor_position: Vector3 = tuk_tuk.global_position if vehicle_is_driven else player.global_position
+	if not vehicle_is_driven and player.global_position.distance_to(tuk_tuk.global_position) < 3.2:
 		prompt_label.text = "Press E to drive the tuk-tuk"
-	elif tuk_tuk.driving:
+	elif vehicle_is_driven:
 		prompt_label.text = "WASD drive  •  X brake  •  E exit"
 	else:
 		prompt_label.text = "Explore the city and follow the gold marker"
@@ -44,7 +45,7 @@ func _process(_delta: float) -> void:
 		_complete_mission()
 
 func _unhandled_input(event: InputEvent) -> void:
-	if event.is_action_pressed("interact") and not tuk_tuk.driving:
+	if event.is_action_pressed("interact") and not bool(tuk_tuk.get("driving")):
 		if player.global_position.distance_to(tuk_tuk.global_position) < 3.2:
 			tuk_tuk.call("enter_vehicle", player)
 

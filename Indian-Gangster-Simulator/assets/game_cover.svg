@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+<defs>
+  <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#0876c9"/><stop offset=".48" stop-color="#f0a55a"/><stop offset="1" stop-color="#291d27"/></linearGradient>
+  <linearGradient id="sunset" x2="0" y2="1"><stop stop-color="#ffcf82"/><stop offset="1" stop-color="#b95c3b"/></linearGradient>
+  <linearGradient id="chair" x2="0" y2="1"><stop stop-color="#b9202e"/><stop offset=".6" stop-color="#641522"/><stop offset="1" stop-color="#270d16"/></linearGradient>
+  <linearGradient id="gold" x2="0" y2="1"><stop stop-color="#fff1ad"/><stop offset=".4" stop-color="#e7b64d"/><stop offset="1" stop-color="#9c5b1c"/></linearGradient>
+  <linearGradient id="suit" x2="0" y2="1"><stop stop-color="#242b33"/><stop offset="1" stop-color="#080d13"/></linearGradient>
+  <linearGradient id="glass" x2="0" y2="1"><stop stop-color="#7bd5f8"/><stop offset="1" stop-color="#20364d"/></linearGradient>
+  <filter id="glow"><feGaussianBlur stdDeviation="12"/></filter>
+  <filter id="soft"><feGaussianBlur stdDeviation="3"/></filter>
+</defs>
+<rect width="1280" height="720" fill="url(#sky)"/>
+<circle cx="1010" cy="290" r="132" fill="#ffd58b" opacity=".42" filter="url(#glow)"/>
+<circle cx="1010" cy="290" r="86" fill="#ffe3a9" opacity=".72"/>
+<path d="M0 260 Q210 180 420 260 T850 230 T1280 245 V430 H0Z" fill="#f7bd7c" opacity=".12"/>
+<g fill="#fff1dd" opacity=".3">
+ <path d="M90 130q42-34 82 0q39-26 78 4q-36 18-78 14q-54 11-82-18z"/>
+ <path d="M720 125q44-28 80 0q40-31 83 8q-46 22-86 13q-42 9-77-21z"/>
+</g>
+<!-- distant skyline -->
+<g fill="#38414b" opacity=".7">
+ <path d="M0 414h70v-115h34v115h33v-158h44v158h35v-97h30v97h36v-133h37v133h28v-91h42v91h35v-171h45v171h42v-113h37v113h35v-145h46v145h28v-83h42v83h30v-164h42v164h40v-102h37v102h30v-147h43v147h31v-94h44v94h33v-128h39v128h32v-80h32v80h38v-115h44v115h50v300H0z"/>
+ <path d="M180 256l20-53 20 53zm300-25l20-70 20 70zm420-20l24-68 24 68z" fill="#59606a"/>
+</g>
+<!-- old Mumbai inspired gateway arch -->
+<g transform="translate(900 300)" fill="#bd8a5b" stroke="#e2b77a" stroke-width="5">
+ <path d="M0 124h290v225H0z"/>
+ <path d="M52 349V214q0-94 94-94t94 94v135h-44V221q0-50-50-50t-50 50v128z" fill="#372c2b" stroke="none"/>
+ <path d="M18 124l22-90h210l22 90z" fill="#d1a16a"/>
+ <path d="M32 34l16-22h192l16 22z" fill="#e1b77b"/>
+ <path d="M13 349v-20h264v20z" fill="#936548"/>
+ <path d="M74 87v-29h18v29zm198 0V58h18v29z" fill="#e9c48b" stroke="none"/>
+ <path d="M10 128h270" stroke="#5e3a2e" stroke-width="9"/>
+</g>
+<!-- helicopter in distance -->
+<g transform="translate(845 112)" fill="#243447" stroke="#172331" stroke-width="5">
+ <path d="M0 42q42-36 104-24l55 12-25 26-105 6z"/>
+ <path d="M138 46l50-34 17 4-30 50-47 12z"/>
+ <path d="M60 20l-8-26 10-3 16 29z"/>
+ <path d="M62-5l-215-12" fill="none" stroke="#19293a" stroke-width="6"/>
+ <path d="M65-5l190-18" fill="none" stroke="#19293a" stroke-width="6"/>
+ <path d="M79 53l-4 26m42-22 8 21" fill="none" stroke-width="5"/>
+ <path d="M-22 60l-4 10h175" fill="none" stroke="#192b3d" stroke-width="4"/>
+</g>
+<!-- foreground city street -->
+<path d="M0 480 Q260 442 510 495 T900 474 T1280 500 V720 H0Z" fill="#343338"/>
+<path d="M0 524 Q260 482 510 535 T900 514 T1280 536" fill="none" stroke="#d6b36d" stroke-width="5" opacity=".42"/>
+<path d="M0 605 Q320 550 640 612 T1280 602 V720 H0Z" fill="#181a20"/>
+<g stroke="#dfc181" stroke-width="4" opacity=".45"><path d="M30 663h90m90-15h76m680 5h110m66-2h90"/></g>
+<!-- SUV on right -->
+<g transform="translate(925 465)">
+ <ellipse cx="175" cy="185" rx="215" ry="32" fill="#05090e" opacity=".6" filter="url(#soft)"/>
+ <path d="M12 95q20-63 76-80l170-7q56 9 83 77l48 37-8 61H0l-10-49z" fill="#101a27" stroke="#aa8e57" stroke-width="5"/>
+ <path d="M94 26l-7 74h91V18zM195 17l9 83h91l-36-74z" fill="url(#glass)" stroke="#344b61" stroke-width="5"/>
+ <path d="M0 112h372v45H0z" fill="#1d2732"/>
+ <path d="M4 107h58l-8 22H8zm304-2h55l8 24h-61z" fill="#f8e6bf"/>
+ <path d="M11 148h352" stroke="#d5b06b" stroke-width="6"/>
+ <circle cx="77" cy="166" r="39" fill="#080b10" stroke="#6d7376" stroke-width="8"/><circle cx="77" cy="166" r="15" fill="#b6b8b3"/>
+ <circle cx="292" cy="166" r="39" fill="#080b10" stroke="#6d7376" stroke-width="8"/><circle cx="292" cy="166" r="15" fill="#b6b8b3"/>
+</g>
+<!-- red and gold throne -->
+<g transform="translate(260 340)">
+ <path d="M0 275V125q0-85 88-105 85-19 178 0 77 17 77 105v150l-38 55H39z" fill="url(#gold)" stroke="#8f571c" stroke-width="8"/>
+ <path d="M28 273V128q0-60 70-78 70-19 142 0 72 18 72 78v145l-35 38H63z" fill="url(#chair)" stroke="#efc56d" stroke-width="10"/>
+ <path d="M52 236V141q0-47 55-59 64-15 128 0 54 12 54 59v95l-38 45H86z" fill="#92202e" stroke="#d99451" stroke-width="5"/>
+ <path d="M36 292q-14 48 16 78h274q29-31 9-78z" fill="url(#gold)" stroke="#8f571c" stroke-width="8"/>
+ <path d="M65 290q-6 38 19 60h209q22-24 13-60z" fill="#641522" stroke="#dfa74e" stroke-width="6"/>
+ <g fill="#f8d88c"><circle cx="24" cy="96" r="8"/><circle cx="316" cy="96" r="8"/><circle cx="47" cy="30" r="7"/><circle cx="294" cy="30" r="7"/></g>
+</g>
+<!-- main character silhouette, seated, no weapon -->
+<g transform="translate(350 168)">
+ <path d="M83 103q-30-8-35-43 2-57 68-65 61 3 74 52 5 43-34 65l-2 36H92z" fill="#111a24"/>
+ <path d="M82 61q-5-50 43-61 37-5 57 24-24 5-44 4-21 21-56 33z" fill="#101319"/>
+ <path d="M71 122q-46 22-65 92l-22 181q6 30 45 35h247q38-5 35-38l-38-168q-19-73-69-96l-42 36-56-1z" fill="url(#suit)" stroke="#080d12" stroke-width="8"/>
+ <path d="M56 127l-29 55 59 29 42-55zm137 2 44 43-42 45-40-48z" fill="#202a35"/>
+ <path d="M89 125l42 52 41-49 21 28-42 85-46-1-34-85z" fill="#f0e3ce"/>
+ <path d="M129 177l-10 100 30 46 27-45-14-101" fill="#f4e7d4"/>
+ <path d="M70 351q70-25 156 2l-7 84H43z" fill="#f0e3cf"/>
+ <path d="M107 117q30 20 60 0" stroke="#d6a75c" stroke-width="9" fill="none"/>
+ <path d="M95 85q33 18 70-2" stroke="#12171d" stroke-width="13" fill="none"/>
+ <path d="M84 50q10-25 38-27 36 1 49 30" stroke="#080d12" stroke-width="15" fill="none"/>
+</g>
+<!-- subtle gold title plate -->
+<g transform="translate(40 34)">
+ <text x="0" y="0" font-family="Georgia,serif" font-size="18" letter-spacing="5" fill="#f3d89c">A JACK STORY</text>
+ <path d="M0 16h248" stroke="#e6bd70" stroke-width="2" opacity=".8"/>
+</g>
+<rect width="1280" height="720" fill="none" stroke="#dfa94f" stroke-width="12" opacity=".7"/>
+</svg>

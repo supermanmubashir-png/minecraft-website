@@ -9,7 +9,7 @@ A Godot 4 Indian open-world adventure prototype starring Jack.
 
 ## Current prototype features
 - New title, cinematic cover-art splash and cinematic menu with animated zoom, fade transitions, and original gold-accented controls.
-- Uploaded cover artwork configured as the project icon.
+- Original vector game icon and widescreen cinematic cover assets are included in SVG format for reliable Godot 4.0 importing.
 - Story and sandbox entry modes.
 - Compatibility renderer and upgraded procedural Indian-inspired city.
 - Buildings with four-sided multi-mesh window grids, roof trims, entrance doors, and balcony ledges.

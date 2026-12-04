@@ -1,6 +1,6 @@
 extends Control
 
-const COVER_TEXTURE: Texture2D = preload("res://assets/game_icon.webp")
+const COVER_TEXTURE: Texture2D = preload("res://assets/game_cover.svg")
 const GOLD := Color("#e7bd64")
 const CREAM := Color("#fff3dc")
 

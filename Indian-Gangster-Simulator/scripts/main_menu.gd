@@ -13,9 +13,9 @@ func _build_menu() -> void:
 
 	var glow := ColorRect.new()
 	glow.color = Color("#172638")
-	gl.position = Vector2(0, 0)
-	gl.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
-	gl.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	glow.position = Vector2(0, 0)
+	glow.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
+	glow.mouse_filter = Control.MOUSE_FILTER_IGNORE
 	add_child(glow)
 	move_child(glow, 0)
 

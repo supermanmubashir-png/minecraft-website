@@ -165,7 +165,11 @@ func load_game() -> void:
 	var parsed = JSON.parse_string(file.get_as_text())
 	if typeof(parsed) == TYPE_DICTIONARY:
 		game_mode = str(parsed.get("game_mode", "sandbox"))
-		completed_missions = parsed.get("completed_missions", [])
+		completed_missions.clear()
+		var saved_missions = parsed.get("completed_missions", [])
+		if saved_missions is Array:
+			for mission_id in saved_missions:
+				completed_missions.append(str(mission_id))
 		player_cash = int(parsed.get("player_cash", 500))
 		city_name = str(parsed.get("city_name", "Naya Mumbai"))
 		player_name = str(parsed.get("player_name", "Jack"))

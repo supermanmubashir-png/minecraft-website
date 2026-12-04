@@ -8,7 +8,7 @@ A Godot 4 Indian open-world adventure prototype starring Jack.
 3. Open the project and press F5.
 
 ## Current prototype features
-- New title, splash screen and main menu.
+- New title, cinematic cover-art splash and cinematic menu with animated zoom, fade transitions, and original gold-accented controls.
 - Uploaded cover artwork configured as the project icon.
 - Story and sandbox entry modes.
 - Compatibility renderer and upgraded procedural Indian-inspired city.
@@ -22,13 +22,13 @@ A Godot 4 Indian open-world adventure prototype starring Jack.
 - WASD movement and steering, X vehicle brake, Shift sprint, Space jump, E interact.
 - Moving low-poly traffic and roaming pedestrian NPC prototypes.
 - A 12-chapter authored story outline with waypoint objectives and rewards.
-- Local save data for cash and completed objectives.
+- Local save data for cash and completed objectives; mission IDs are converted safely from JSON arrays.
 
 ## Controls
 Open Settings / Controls from the main menu to remap actions. Settings are saved in the user's local game data. Default controls: WASD move/steer, Shift sprint, Space jump, E interact/enter/exit, X brake, mouse to look, Escape to release the cursor.
 
 ## Scope and limitations
-This is an actively developed prototype, not a finished commercial open-world game. The visual update adds more complete architectural facades, atmosphere and lighting, but remains far below GTA V production quality. Characters, traffic and vehicles still use simple prototype geometry. The campaign is a first authored pass with waypoint objectives, not yet a cinematic branching story. Multiplayer networking remains a connection prototype; synchronized gameplay is not complete. Sound, detailed interiors, polished character art, advanced traffic AI and further performance testing remain future work.
+This is an actively developed prototype, not a finished commercial open-world game. The cinematic splash/menu uses the supplied game cover and original UI styling. The city visual update adds architectural detail and atmosphere, but remains far below GTA V production quality. Characters, traffic and vehicles still use simple prototype geometry. The campaign is a first authored pass with waypoint objectives, not yet a cinematic branching story. Multiplayer networking remains a connection prototype; synchronized gameplay is not complete. Sound, detailed interiors, polished character art, advanced traffic AI and further performance testing remain future work.
 
 ## Performance
 Uses Godot's Compatibility renderer and lightweight procedural meshes for older PCs and integrated graphics. Shadow and city-detail performance still needs testing on the target computer.

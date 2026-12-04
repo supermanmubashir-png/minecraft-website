@@ -68,7 +68,10 @@ mesh = SubResource("SphereMesh_lamp")
 position = Vector3(0.48, 0.85, -1.18)
 mesh = SubResource("SphereMesh_lamp")
 
-[node name="Camera3D" type="Camera3D" parent="."]
-position = Vector3(0, 3.2, 6.5)
-rotation_degrees = Vector3(-16, 180, 0)
+[node name="CameraPivot" type="Node3D" parent="."]
+position = Vector3(0, 0.8, 0)
+
+[node name="Camera3D" type="Camera3D" parent="CameraPivot"]
+position = Vector3(0, 2.8, 6.5)
+rotation_degrees = Vector3(-16, 0, 0)
 current = false

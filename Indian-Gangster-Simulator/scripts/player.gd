@@ -3,24 +3,30 @@ extends CharacterBody3D
 @export var walk_speed := 5.0
 @export var sprint_speed := 8.0
 @export var jump_velocity := 4.5
-@export var mouse_sensitivity := 0.002
+
 var gravity: float = ProjectSettings.get_setting("physics/3d/default_gravity")
 var active := true
+
 @onready var pivot: Node3D = $CameraPivot
+@onready var spring_arm: SpringArm3D = $CameraPivot/SpringArm3D
 
 func _ready() -> void:
+	spring_arm.spring_length = GameData.camera_distance
 	Input.mouse_mode = Input.MOUSE_MODE_CAPTURED
 
 func _unhandled_input(event: InputEvent) -> void:
 	if not active:
 		return
-	if event is InputEventMouseMotion and Input.mouse_mode == Input.MOUSE_MODE_CAPTURED:
-		rotate_y(-event.relative.x * mouse_sensitivity)
-		pivot.rotate_x(-event.relative.y * mouse_sensitivity)
-		pivot.rotation.x = clamp(pivot.rotation.x, -1.1, 0.8)
-	if event.is_action_pressed("ui_cancel"):
+	if event.is_action_pressed("pause") or event.is_action_pressed("ui_cancel"):
 		Input.mouse_mode = Input.MOUSE_MODE_VISIBLE
-	if event is InputEventMouseButton and event.pressed:
+		return
+	if event is InputEventMouseMotion and Input.mouse_mode == Input.MOUSE_MODE_CAPTURED:
+		var sensitivity: float = GameData.mouse_sensitivity
+		rotate_y(-event.relative.x * sensitivity)
+		var vertical_sign := 1.0 if GameData.invert_mouse_y else -1.0
+		pivot.rotate_x(event.relative.y * sensitivity * vertical_sign)
+		pivot.rotation.x = clampf(pivot.rotation.x, -1.15, 0.85)
+	elif event is InputEventMouseButton and event.pressed and Input.mouse_mode == Input.MOUSE_MODE_VISIBLE:
 		Input.mouse_mode = Input.MOUSE_MODE_CAPTURED
 
 func _physics_process(delta: float) -> void:

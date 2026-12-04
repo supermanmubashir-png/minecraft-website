@@ -1,37 +1,35 @@
-# Indian Gangster Simulator
+# Indian Underworld: Rise of a Don
 
-A Godot 4 Indian-inspired open-city gameplay prototype.
+A Godot 4 Indian open-world adventure prototype starring Jack.
 
 ## Import
-1. Install Godot 4.3 or newer.
-2. Download/clone this repository.
-3. In Godot, select **Import** and choose `Indian-Gangster-Simulator/project.godot`.
-4. Press **F5** to run.
+1. Open Godot 4.0 or newer.
+2. Select Import and choose `Indian-Gangster-Simulator/project.godot`.
+3. Open the project and press F5.
 
-## Playable features
-- Splash screen and main menu.
+## Current prototype features
+- New title, splash screen and main menu.
+- Uploaded cover artwork configured as the project icon.
 - Story and sandbox entry modes.
-- Procedurally generated low-poly city blocks and road network.
-- Third-person player movement, sprinting, jumping and mouse camera.
-- Enter and drive the yellow tuk-tuk; press E again to exit.
-- Moving low-poly traffic and roaming pedestrian NPCs.\n- A 12-chapter authored story outline with named contacts, dialogue, objectives and rewards.\n- Mobile touch action buttons on mobile builds.\n- A basic community-house entrance interaction and multiplayer avatar synchronization scaffold.\n- Repeatable city delivery/exploration objectives with a world marker.
-- ₹250 reward per completed objective.
-- Save button stores cash and completed objective IDs locally.
-- Basic ENet host/join room connection screen.
+- Compatibility renderer and procedural Indian-inspired city.
+- Low-poly building facades with window details, sidewalks, road markings and street lamps.
+- Third-person mouse-look camera with sensitivity, vertical inversion and camera-distance settings.
+- Remappable keyboard and mouse-button controls, duplicate-binding checks and reset-to-defaults.
+- Jack is the named player character in the HUD.
+- Enter and drive the yellow tuk-tuk; mouse-look works while driving.
+- WASD movement and steering, X vehicle brake, Shift sprint, Space jump, E interact.
+- Moving low-poly traffic and roaming pedestrian NPC prototypes.
+- A 12-chapter authored story outline with waypoint objectives and rewards.
+- Local save data for cash and completed objectives.
 
 ## Controls
-- WASD: move / drive
-- Mouse: look
-- Shift: sprint on foot
-- Space: jump
-- E: interact / enter or exit tuk-tuk
-- Esc: release mouse
+Open Settings / Controls from the main menu to remap actions. Settings are saved in the user's local game data. Default controls: WASD move/steer, Shift sprint, Space jump, E interact/enter/exit, X brake, mouse to look, Escape to release the cursor.
 
-## Current scope
-This is an expanding prototype, not a finished GTA-scale release. The city is procedural and low-poly. Current objectives are repeatable prototype tasks, not 120 authored story missions. The tuk-tuk has simple arcade movement. Multiplayer currently creates a connection only; it does not yet synchronize player movement or game state. The 12-chapter campaign is a first authored pass with waypoint objectives; it is not yet a cinematic, branching campaign. NPCs and traffic use simple placeholder meshes and basic movement. The interior is a simple prototype space. Multiplayer avatar synchronization is a scaffold and still needs server/client spawning, interpolation testing and reliable session management. Mobile controls are basic touch actions. Sound design, detailed vehicle models, richer interiors, traffic rules, mission cutscenes, and final environment art remain future work.
+## Scope and limitations
+This is an actively developed prototype, not a finished commercial open-world game. The graphics update adds architectural detail and atmosphere but does not yet match Indian Bikes Driving 3D or GTA. Characters, traffic and vehicles still use simple prototype geometry. The campaign is a first authored pass with waypoint objectives, not yet a cinematic branching story. Multiplayer networking remains a connection prototype; synchronized gameplay is not complete. Sound, detailed interiors, polished character art, advanced traffic AI and further performance testing remain future work.
 
 ## Performance
-Uses the Godot Compatibility renderer and simple meshes for older PCs and integrated graphics.
+Uses Godot's Compatibility renderer and lightweight procedural meshes for older PCs and integrated graphics. Shadow and city-detail performance still needs testing on the target computer.
 
 ## Credits
 Game concept and direction: Mubashir. Planning collaborators: Noman and Izaan.

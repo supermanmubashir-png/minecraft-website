@@ -4,9 +4,11 @@ const PORT := 8910
 var peer: ENetMultiplayerPeer
 
 func _ready() -> void:
+	Input.mouse_mode = Input.MOUSE_MODE_VISIBLE
 	var bg := ColorRect.new()
 	bg.color = Color("#101b24")
 	bg.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
+	bg.mouse_filter = Control.MOUSE_FILTER_IGNORE
 	add_child(bg)
 	var panel := VBoxContainer.new()
 	panel.set_anchors_preset(Control.PRESET_CENTER)
@@ -36,7 +38,7 @@ func _ready() -> void:
 	back.pressed.connect(func(): get_tree().change_scene_to_file("res://scenes/main_menu.tscn"))
 	panel.add_child(back)
 	var note := Label.new()
-	note.text = "Prototype networking: share your public IP safely only with people you know. Router/firewall setup may be required."
+	note.text = "Prototype networking: share an IP only with people you know. Router/firewall setup may be required."
 	note.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
 	panel.add_child(note)
 

@@ -60,6 +60,18 @@ func _create_city() -> void:
 	ground.material_override = ground_mat
 	add_child(ground)
 
+	# The visual plane has no physics by itself. This collision floor keeps Jack
+	# and vehicles on the city surface instead of falling through the world.
+	var ground_body := StaticBody3D.new()
+	ground_body.name = "GroundCollision"
+	var ground_collision := CollisionShape3D.new()
+	var ground_shape := BoxShape3D.new()
+	ground_shape.size = Vector3(180.0, 1.0, 180.0)
+	ground_collision.shape = ground_shape
+	ground_body.position = Vector3(0.0, -0.5, 0.0)
+	ground_body.add_child(ground_collision)
+	add_child(ground_body)
+
 	var environment_node := WorldEnvironment.new()
 	var environment := Environment.new()
 	environment.background_mode = Environment.BG_SKY
@@ -72,8 +84,11 @@ func _create_city() -> void:
 	sky.sky_material = sky_material
 	environment.sky = sky
 	environment.ambient_light_source = Environment.AMBIENT_SOURCE_SKY
-	environment.ambient_light_energy = 0.72
+	environment.ambient_light_energy = 0.82
 	environment.tonemap_mode = Environment.TONE_MAPPER_FILMIC
+	environment.fog_enabled = true
+	environment.fog_light_color = Color("#b8c8d4")
+	environment.fog_density = 0.0012
 	environment_node.environment = environment
 	add_child(environment_node)
 
@@ -102,26 +117,88 @@ func _create_building(pos: Vector3, height: float, width: float) -> void:
 	mesh.size = Vector3(width, height, width)
 	building.mesh = mesh
 	building.position = pos + Vector3(0, height / 2.0, 0)
-	var mat := StandardMaterial3D.new()
-	var palette := [Color("#c78b62"), Color("#d6c09a"), Color("#8d9e9a"), Color("#b66f54"), Color("#b8a17c"), Color("#9a786b")]
-	mat.albedo_color = palette[randi() % palette.size()]
-	mat.roughness = 0.9
-	building.material_override = mat
+
+	var palette := [
+		Color("#b98b70"), Color("#d0b99a"), Color("#87999a"),
+		Color("#ad765e"), Color("#b6a17d"), Color("#8e7770")
+	]
+	var facade := StandardMaterial3D.new()
+	facade.albedo_color = palette[randi() % palette.size()]
+	facade.roughness = 0.92
+	building.material_override = facade
 	add_child(building)
 
+	# Flat roof lip and dark lower entrance give the procedural blocks a more
+	# deliberate architectural silhouette without expensive high-poly meshes.
+	var roof_trim := StandardMaterial3D.new()
+	roof_trim.albedo_color = facade.albedo_color.darkened(0.18)
+	roof_trim.roughness = 0.88
+	_add_box(building, Vector3(0, height / 2.0 + 0.12, 0), Vector3(width + 0.3, 0.24, width + 0.3), roof_trim)
+
 	var glass := StandardMaterial3D.new()
-	glass.albedo_color = Color("#385d72")
-	glass.metallic = 0.12
-	glass.roughness = 0.28
-	var window_columns: int = maxi(1, int(width / 2.4))
-	var floors: int = maxi(1, int(height / 3.0))
-	for floor_index in range(floors):
-		var y := -height / 2.0 + 1.7 + float(floor_index) * 2.6
-		if y > height / 2.0 - 0.5:
-			continue
-		for column in range(window_columns):
-			var x := (float(column) - float(window_columns - 1) / 2.0) * 1.7
-			_add_box(building, Vector3(x, y, -width / 2.0 - 0.055), Vector3(0.88, 1.05, 0.09), glass)
+	glass.albedo_color = Color("#29485c")
+	glass.metallic = 0.18
+	glass.roughness = 0.24
+
+	var window_mesh := BoxMesh.new()
+	window_mesh.size = Vector3(0.88, 1.05, 0.10)
+	var window_multimesh := MultiMesh.new()
+	window_multimesh.transform_format = MultiMesh.TRANSFORM_3D
+	window_multimesh.mesh = window_mesh
+
+	var columns: int = maxi(1, int(width / 2.3))
+	var floors: int = maxi(1, int(height / 2.8))
+	var safe_floor_count: int = maxi(1, floors - 1)
+	var total_windows: int = columns * safe_floor_count * 4
+	window_multimesh.instance_count = total_windows
+	var instance_index := 0
+	for face in range(4):
+		for floor_index in range(safe_floor_count):
+			var y := -height / 2.0 + 1.65 + float(floor_index) * 2.55
+			for column in range(columns):
+				var horizontal := (float(column) - float(columns - 1) / 2.0) * 1.75
+				var local_position := Vector3.ZERO
+				var rotation := 0.0
+				match face:
+					0:
+						local_position = Vector3(horizontal, y, -width / 2.0 - 0.055)
+					1:
+						local_position = Vector3(horizontal, y, width / 2.0 + 0.055)
+					2:
+						local_position = Vector3(-width / 2.0 - 0.055, y, horizontal)
+						rotation = PI / 2.0
+					3:
+						local_position = Vector3(width / 2.0 + 0.055, y, horizontal)
+						rotation = PI / 2.0
+				var window_transform := Transform3D(Basis(Vector3.UP, rotation), local_position)
+				window_multimesh.set_instance_transform(instance_index, window_transform)
+				instance_index += 1
+
+	var windows := MultiMeshInstance3D.new()
+	windows.multimesh = window_multimesh
+	windows.material_override = glass
+	building.add_child(windows)
+
+	var door_material := StandardMaterial3D.new()
+	door_material.albedo_color = Color("#46382f")
+	door_material.roughness = 0.75
+	_add_box(
+		building,
+		Vector3(0, -height / 2.0 + 1.05, -width / 2.0 - 0.07),
+		Vector3(0.95, 2.0, 0.12),
+		door_material
+	)
+
+	# Narrow balcony ledges on the street-facing side help break up large walls.
+	if height >= 7.0:
+		var balcony_material := StandardMaterial3D.new()
+		balcony_material.albedo_color = Color("#777c7b")
+		balcony_material.metallic = 0.15
+		for floor_index in range(1, floors):
+			var y := -height / 2.0 + 1.25 + float(floor_index) * 2.55
+			if y > height / 2.0 - 0.6:
+				continue
+			_add_box(building, Vector3(0, y, -width / 2.0 - 0.28), Vector3(width * 0.72, 0.12, 0.48), balcony_material)
 
 	var body := StaticBody3D.new()
 	var collision := CollisionShape3D.new()
